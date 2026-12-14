@@ -23,12 +23,12 @@ Point `stats` and `allstats` at the Leaderboard action and everything else at th
 Under your Streamer.bot base directory:
 
 ```
-Chat Games/Blackjack Game/BJG-Settings.json              ← settings and chat messages
-Chat Games/Blackjack Game/uiframework.layout.json        ← your layout of the window: theme, renamed or hidden pages and fields
-Chat Games/Blackjack Game/Overlay/blackjack_overlay.html ← the OBS browser source
-Chat Games/Blackjack Game/Overlay/blackjack_state.json   ← the live state the overlay reads
-Chat Games/Logs/BJG-log-yyyy-MM-dd.txt                   ← one log file per day
-UIFramework/lib/<version>/UIFramework.dll                ← the settings window, downloaded on first open
+Chat Games/Blackjack Game/BJG-Settings.json                   ← settings and chat messages
+Chat Games/Blackjack Game/UIFramework/uiframework.layout.json ← your layout of the window: theme, renamed or hidden pages and fields
+Chat Games/Blackjack Game/Overlay/blackjack_overlay.html      ← the OBS browser source
+Chat Games/Blackjack Game/Overlay/blackjack_state.json        ← the live state the overlay reads
+Chat Games/Logs/BJG-log-yyyy-MM-dd.txt                        ← one log file per day
+UIFramework/lib/<version>/UIFramework.dll                     ← the settings window, downloaded on first open
 ```
 
 The overlay folder is the one piece you can move; see the Overlay section below. Nothing here needs editing by hand — the settings window writes all of it.
@@ -79,7 +79,7 @@ The ☀️ / 🌙 button at the bottom left. The window reopens in the other the
 
 **Q: Can I rearrange the window?**
 
-Yes. The pencil at the bottom left switches to the customise mode: drag a field onto another to reorder it, onto a page in the rail to move it there, right-click for *Rename*, *Hide* and *Move to page*; pages can be renamed, reordered, given another icon or hidden the same way. The bar on top picks the accent colour and the language of the shared labels, and *Reset layout* puts everything back. It all lives in `uiframework.layout.json` next to `BJG-Settings.json`, so an update of the game never undoes it. A hidden field keeps its value.
+Yes. The pencil at the bottom left switches to the customise mode: drag a field onto another to reorder it, onto a page in the rail to move it there, right-click for *Rename*, *Hide* and *Move to page*; pages can be renamed, reordered, given another icon or hidden the same way. The bar on top picks the accent colour and the language of the shared labels, and *Reset layout* puts everything back. It all lives in `UIFramework\uiframework.layout.json` next to `BJG-Settings.json`, so an update of the game never undoes it. A hidden field keeps its value.
 
 ---
 

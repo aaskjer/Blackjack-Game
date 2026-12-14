@@ -33,7 +33,7 @@ Work through the pages in the rail, save, and you are playing. The game reads it
 
 Three pages are worth a look before the first hand: **Table** for the stakes and the dealer, **Access** for the points variable and who may play, and **Messages** if you want the game to sound like your channel. Every chat line there comes with a live preview, filled in the way chat will see it.
 
-The pencil at the bottom left opens the customise mode: rename, reorder, hide or move pages and fields by drag and drop or from their context menu, pick an accent colour, and the window keeps that layout in `uiframework.layout.json` next to the settings — through every update of the game.
+The pencil at the bottom left opens the customise mode: rename, reorder, hide or move pages and fields by drag and drop or from their context menu, pick an accent colour, and the window keeps that layout in `UIFramework\uiframework.layout.json` next to the settings — through every update of the game.
 
 <p align="center"><img alt="The Messages page with its chat preview" src="Assets/screenshots/settings-messages.png" width="460"></p>
 
