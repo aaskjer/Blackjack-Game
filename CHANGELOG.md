@@ -2,6 +2,17 @@
 
 Everything worth knowing about, newest first.
 
+## [17.5.5] - 2026-12-14
+
+### Changed
+
+- The settings action is 1.0.0, the host block UIFramework 3.0.1's. The window offers UIFramework 3.0.1 on its next
+  open. Nothing in your settings changes.
+- **The window's layout file has moved.** `uiframework.layout.json`, which keeps the theme and your layout of the
+  window, lies in the folder `UIFramework` next to `BJG-Settings.json` now. The window moves it there by itself.
+- **An update straight from a version before v17.0.0** starts the window dark: `DarkMode` in the old settings file is
+  no longer taken over. The button at the bottom left picks the theme; the settings themselves are read as before.
+
 ## [17.5.4] - 2026-11-15
 
 ### Added
