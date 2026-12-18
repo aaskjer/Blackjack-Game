@@ -2,6 +2,18 @@
 
 Everything worth knowing about, newest first.
 
+## [17.5.6] - 2026-12-18
+
+### Fixed
+
+- **The commands without a `!` no longer answer ordinary chat.** Streamer.bot hears `hit`, `stand`, `double`,
+  `split`, `insurance`, `surrender`, `repeat`, `quit`, `join`, `deal` and `resettut` at the start of any line, so
+  "Stand nicht drin" got "nothing on the table" back. The game now takes them only as a line of their own; `join`
+  may carry a bet (`join 500`, `join all`). Anything else on the line and the game stays silent.
+- **No game running, no answer.** A lone `hit` or `stand` while no hand, duel or House table is running on that
+  platform is passed over; "nothing on the table" goes out only while a game is on. `join` and `deal` without a
+  table stay silent too.
+
 ## [17.5.5] - 2026-12-14
 
 ### Changed
