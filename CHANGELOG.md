@@ -4,6 +4,14 @@ Everything worth knowing about, newest first.
 
 ## [17.5.6] - 2026-12-18
 
+### Changed
+
+- **Commands without arguments listen to the whole line.** In the import, every command but `!blackjack`, `!bjduel`,
+  `!house` and `join` has its Location set to Exact, so Streamer.bot no longer even runs the game for "Stand nicht
+  drin". The four that take a bet, a name or a rule set stay at Start. A game already installed keeps its commands
+  as they are and is covered by the game's own check below; to switch it too, set Location to Exact on those
+  commands in Streamer.bot or import the new file.
+
 ### Fixed
 
 - **The commands without a `!` no longer answer ordinary chat.** Streamer.bot hears `hit`, `stand`, `double`,
