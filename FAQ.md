@@ -112,6 +112,9 @@ Ctrl+S saves. Ctrl+1 to Ctrl+9 jump to the first nine pages in the rail's order.
 
 Those are the defaults — your streamer may have bound them to other words.
 
+The words without a `!` count only as a message of their own: `stand` plays, "stand still for a second" is just
+chat. `join` may carry a bet (`join 500`). While no game is running, the game does not answer them at all.
+
 ---
 
 **Q: What bet shortcuts are there?**
