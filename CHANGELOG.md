@@ -2,6 +2,15 @@
 
 Everything worth knowing about, newest first.
 
+## [17.5.7] - 2026-12-20
+
+### Fixed
+
+- **One Bot account and one Send as /me on the Messages page.** The two cooldown replies had no group, so the
+  window showed the cooldown's own pair of switches a second time above the message picker. The replies are now
+  listed under Cooldown in the picker, and while one of them is picked, the switches below the chat preview are the
+  cooldown's. Your settings stay as they are.
+
 ## [17.5.6] - 2026-12-18
 
 ### Changed
